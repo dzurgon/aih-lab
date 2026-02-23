@@ -1,0 +1,6 @@
+data/
+*.ndjson
+*.csv
+checkpoints/
+__pycache__/
+.env
